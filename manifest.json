@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Google",
+  "version": "1.0",
+  "description": "Opens Google.com in a new tab when clicked.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": "icon.png"
+  },
+  "permissions": []
+}
